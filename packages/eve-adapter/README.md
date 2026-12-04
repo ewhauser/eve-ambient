@@ -3,18 +3,28 @@
 The official Eve ingress and delivery adapter for `@ewhauser/eve-ambient`.
 
 ```sh
-pnpm add @ewhauser/eve-ambient @ewhauser/eve-ambient-eve eve@1.5.0
+pnpm add @ewhauser/eve-ambient @ewhauser/eve-ambient-eve eve@1.9.0
 ```
 
-The adapter targets exactly Eve `1.5.0`, whose native channel delivery
+The adapter targets exactly Eve `1.9.0`, whose native channel delivery
 idempotency handles retries across replay and session owner handoffs.
 
-Eve 1.5.0 bundles Workflow 5.8.0. New runs use spec 10 on the bundled local and
+Eve 1.9.0 bundles Workflow 5.9.0. New runs use spec 10 on the bundled local and
 Vercel Worlds. On `@ewhauser/world-celld@0.11.0`, Eve uses the World's spec 8
 without an environment override. Eve sessions require atomic start hooks, so
 use the asynchronous World factory and matching worker that advertises that
 capability. The older celld 0.3.x line documented for standalone Ambient
-workflows lacks it. Postgres migration 0033 applies only to the Postgres World.
+workflows lacks it.
+
+For the Postgres World 5.5.3, run its `bootstrap` command before upgrading a
+database created before World 5.0 so migration 0034 runs. This is a Postgres
+schema migration.
+
+For self-hosted deployments without per-deployment routing, resolve pending
+Eve approvals on the old version before upgrading. Eve 1.9.0 rejects answers
+to sessions created by a different Eve version. See [Eve's self-hosted upgrade
+guide](https://eve.dev/docs/guides/deployment/self-hosted-operations#upgrade-a-self-hosted-agent)
+for session recovery and deployment routing.
 
 ## Attention route
 

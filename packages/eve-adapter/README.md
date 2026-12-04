@@ -20,6 +20,12 @@ For the Postgres World 5.5.3, run its `bootstrap` command before upgrading a
 database created before World 5.0 so migration 0034 runs. This is a Postgres
 schema migration.
 
+For self-hosted deployments without per-deployment routing, resolve pending
+Eve approvals on the old version before upgrading. Eve 1.9.0 rejects answers
+to sessions created by a different Eve version. See [Eve's self-hosted upgrade
+guide](https://eve.dev/docs/guides/deployment/self-hosted-operations#upgrade-a-self-hosted-agent)
+for session recovery and deployment routing.
+
 ## Attention route
 
 ```ts

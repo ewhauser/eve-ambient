@@ -58,8 +58,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/eve-adapter
       eve:
-        specifier: 1.9.0
-        version: 1.9.0(@nuxt/kit@4.4.8)(ai@7.0.177(zod@4.6.6))(react@19.2.8)
+        specifier: 1.11.0
+        version: 1.11.0(@nuxt/kit@4.4.8)(ai@7.0.177(zod@4.6.6))(react@19.2.8)
     devDependencies:
       '@types/node':
         specifier: ^26.3.0
@@ -114,8 +114,8 @@ importers:
         specifier: workspace:*
         version: link:../ambient
       eve:
-        specifier: 1.9.0
-        version: 1.9.0(@nuxt/kit@4.4.8)(ai@7.0.177(zod@4.6.6))(react@19.2.8)
+        specifier: 1.11.0
+        version: 1.11.0(@nuxt/kit@4.4.8)(ai@7.0.177(zod@4.6.6))(react@19.2.8)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -1710,8 +1710,8 @@ packages:
     resolution: {integrity: sha512-aIL5Fx7mawVa300al2BnEE4iNvo1qETxLrPI/o05L7z6go7fCw1J6EQmbK4FmJ2AS7kgVF/KEZWufBfdClMcPg==}
     engines: {node: '>= 0.6'}
 
-  eve@1.9.0:
-    resolution: {integrity: sha512-DVBM/eZt72P40RVLtzOYb3YptlZOpMT58UxF9vqqvWpC+RjclHu9P0wObpQ7ca56CFvI9OF+/h2F5QMAV7ixTQ==}
+  eve@1.11.0:
+    resolution: {integrity: sha512-VCFts88nu+mev4BKAD/pwG2wrrrZedDjBLd3UVK8RCMwYhegh5RngPTcC9r1k/n63zR0CeB/ookWywvHTkeiBw==}
     engines: {node: '>=24'}
     hasBin: true
     peerDependencies:
@@ -5031,7 +5031,7 @@ snapshots:
 
   etag@1.8.1: {}
 
-  eve@1.9.0(@nuxt/kit@4.4.8)(ai@7.0.177(zod@4.6.6))(react@19.2.8):
+  eve@1.11.0(@nuxt/kit@4.4.8)(ai@7.0.177(zod@4.6.6))(react@19.2.8):
     dependencies:
       ai: 7.0.177(zod@4.6.6)
       nitro: 3.0.261103-rc

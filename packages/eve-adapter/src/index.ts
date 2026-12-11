@@ -24,7 +24,7 @@ export {
   type EveGitHubPullRequestTarget,
 } from "./github.js";
 
-export const SUPPORTED_EVE_VERSION = "1.9.0" as const;
+export const SUPPORTED_EVE_VERSION = "1.11.0" as const;
 
 export type EveChannelAuth = ChannelSendOptions["auth"];
 

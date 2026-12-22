@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.10.0](https://github.com/ewhauser/eve-ambient/compare/v0.9.0...v0.10.0) (2026-12-22)
+
+
+### Features
+
+* **eve-adapter:** support Eve 1.16.0 ([9e91c2f](https://github.com/ewhauser/eve-ambient/commit/9e91c2f484968af7bbde61bed7068501e9185d02))
+* **eve-adapter:** support Eve 1.5.0 ([#70](https://github.com/ewhauser/eve-ambient/issues/70)) ([409fbf2](https://github.com/ewhauser/eve-ambient/commit/409fbf25e3527ab21a8dd007dea010e8ffcb4122))
+* **eve-adapter:** support Eve 1.9.0 ([#72](https://github.com/ewhauser/eve-ambient/issues/72)) ([9826afb](https://github.com/ewhauser/eve-ambient/commit/9826afbbfbdd2846a5f1d47f5950985ec95d4828))
+
+
+### Bug Fixes
+
+* **deps:** use a patched Vite for release checks ([55e47f2](https://github.com/ewhauser/eve-ambient/commit/55e47f238c6837304ab3bfdfa7e3f3329f297c44))
+
 ## [0.9.0](https://github.com/ewhauser/eve-ambient/compare/v0.8.0...v0.9.0) (2026-11-21)
 
 

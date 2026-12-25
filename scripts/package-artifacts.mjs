@@ -137,11 +137,11 @@ function validateManifest(packagePath, expected) {
   }
 
   if (packagePath === "packages/eve-adapter") {
-    if (manifest.peerDependencies?.eve !== "1.16.0") {
-      failures.push("eve peer dependency must be exactly 1.16.0");
+    if (manifest.peerDependencies?.eve !== "1.27.0") {
+      failures.push("eve peer dependency must be exactly 1.27.0");
     }
-    if (manifest.devDependencies?.eve !== "1.16.0") {
-      failures.push("eve development dependency must be exactly 1.16.0");
+    if (manifest.devDependencies?.eve !== "1.27.0") {
+      failures.push("eve development dependency must be exactly 1.27.0");
     }
   }
 

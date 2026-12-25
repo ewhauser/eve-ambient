@@ -3,27 +3,23 @@
 The official Eve ingress and delivery adapter for `@ewhauser/eve-ambient`.
 
 ```sh
-pnpm add @ewhauser/eve-ambient @ewhauser/eve-ambient-eve eve@1.20.0
+pnpm add @ewhauser/eve-ambient @ewhauser/eve-ambient-eve eve@1.16.0
 ```
 
-The adapter targets exactly Eve `1.20.0`, whose native channel delivery
+The adapter targets exactly Eve `1.16.0`, whose native channel delivery
 idempotency handles retries across replay and session owner handoffs.
 
-Eve 1.20.0 bundles Workflow 5.12.0. New runs use spec 11 on the bundled local and
-Vercel Worlds. On `@ewhauser/world-celld@0.11.0`, Eve uses the World's spec 8
-without an environment override. Eve sessions require atomic start hooks, so
-use the asynchronous World factory and matching worker that advertises that
-capability. The older celld 0.3.x line documented for standalone Ambient
-workflows lacks it.
+Eve 1.16.0 bundles Workflow core 5.10.1. Eve sessions require atomic start
+hooks, so use an asynchronous World factory and a matching worker that
+advertises that capability. The older celld 0.3.x line documented for standalone
+Ambient workflows lacks it.
 
-For Postgres, Eve pins `@workflow/world-postgres@5.8.0` upstream. Run its
-`bootstrap` command before starting a build that upgrades the World so its
-schema migrations apply. When old and new Eve workers share a Postgres queue,
-set `WORKFLOW_ALLOW_SPECULATIVE_DECISIONS=0` until all workers run the new
-version. See the [Workflow Worlds guide](https://eve.dev/docs/guides/deployment/workflow-worlds#use-the-postgres-world).
+For the Postgres World 5.5.3, run its `bootstrap` command before upgrading a
+database created before World 5.0 so migration 0034 runs. This is a Postgres
+schema migration.
 
 For self-hosted deployments without per-deployment routing, resolve pending
-Eve approvals on the old version before upgrading. Eve 1.20.0 rejects answers
+Eve approvals on the old version before upgrading. Eve 1.16.0 rejects answers
 to sessions created by a different Eve version. See [Eve's self-hosted upgrade
 guide](https://eve.dev/docs/guides/deployment/self-hosted-operations#upgrade-a-self-hosted-agent)
 for session recovery and deployment routing.

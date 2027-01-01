@@ -3,13 +3,13 @@
 The official Eve ingress and delivery adapter for `@ewhauser/eve-ambient`.
 
 ```sh
-pnpm add @ewhauser/eve-ambient @ewhauser/eve-ambient-eve eve@1.27.0
+pnpm add @ewhauser/eve-ambient @ewhauser/eve-ambient-eve eve@1.33.0
 ```
 
-The adapter targets exactly Eve `1.27.0`, whose native channel delivery
+The adapter targets exactly Eve `1.33.0`, whose native channel delivery
 idempotency handles retries across replay and session owner handoffs.
 
-Eve 1.27.0 bundles Workflow core 5.13.2. New runs use spec 11 on the local
+Eve 1.33.0 bundles Workflow core 5.13.2. New runs use spec 11 on the local
 World, Vercel Workflow, and modern Postgres Worlds. Eve sessions require atomic start
 hooks, so use an asynchronous World factory and a matching worker that
 advertises that capability. The older celld 0.3.x line documented for standalone
@@ -21,7 +21,7 @@ Eve workers share a Postgres queue, set `WORKFLOW_ALLOW_SPECULATIVE_DECISIONS=0`
 until all workers run the new version. See the [Workflow Worlds guide](https://eve.dev/docs/guides/deployment/workflow-worlds#use-the-postgres-world).
 
 For self-hosted deployments without per-deployment routing, resolve pending
-Eve approvals on the old version before upgrading. Eve 1.27.0 rejects answers
+Eve approvals on the old version before upgrading. Eve 1.33.0 rejects answers
 to sessions created by a different Eve version. See [Eve's self-hosted upgrade
 guide](https://eve.dev/docs/guides/deployment/self-hosted-operations#upgrade-a-self-hosted-agent)
 for session recovery and deployment routing.
